@@ -40,3 +40,5 @@ g++ tic_tac_toe.cpp -o tictactoe
 
 ---
 🎓 University project — Object-Oriented Programming (OOP) · Developed by **Yasir Naeem**.
+
+<!-- updated: 2026-12-27 22:00:18 -->
